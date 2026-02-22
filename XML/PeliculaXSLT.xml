@@ -1,0 +1,523 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type='text/xsl' href='../XSLT/PeliculasXSLT.xsl'?>
+<peliculas>
+    <actores>
+        <actor id="A1">
+            <nombre>Ryan Gosling</nombre>
+            <imagen_actor>../IMG/actors/RyanGoslin.png</imagen_actor>
+        </actor>
+        <actor id="A2">
+            <nombre>Emma Stone</nombre>
+            <imagen_actor>../IMG/actors/EmmaStone.png</imagen_actor>
+        </actor>
+        <actor id="A3">
+            <nombre>Rachel McAdams</nombre>
+            <imagen_actor>../IMG/actors/RachelMcAdams.png</imagen_actor>
+        </actor>
+        <actor id="A4">
+            <nombre>Harrison Ford</nombre>
+            <imagen_actor>../IMG/actors/HarrisonFord.png</imagen_actor>
+        </actor>
+        <actor id="A5">
+            <nombre>Saori Hayami</nombre>
+            <imagen_actor>../IMG/actors/SaoriHayami.png</imagen_actor>
+        </actor>
+        <actor id="A6">
+            <nombre>Miyu Irino</nombre>
+            <imagen_actor>../IMG/actors/MiyuIrino.png</imagen_actor>
+        </actor>
+        <actor id="A7">
+            <nombre>Kei Chika</nombre>
+            <imagen_actor>../IMG/actors/KeiChika.png</imagen_actor>
+        </actor>
+        <actor id="A8">
+            <nombre>Brad Pitt</nombre>
+            <imagen_actor>../IMG/actors/BradPitt.png</imagen_actor>
+        </actor>
+        <actor id="A9">
+            <nombre>Edward Norton</nombre>
+            <imagen_actor>../IMG/actors/EdwardNorton.png</imagen_actor>
+        </actor>
+         <actor id="A10">
+            <nombre>Joseph Gordon-Levitt</nombre>
+            <imagen_actor>../IMG/actors/JosephGordonLevitt.png</imagen_actor>
+        </actor>
+         <actor id="A11">
+            <nombre>Zooey Deschanel</nombre>
+            <imagen_actor>../IMG/actors/ZooeyDeschanel.png</imagen_actor>
+        </actor>
+         <actor id="A12">
+            <nombre>Leonardo Dicaprio</nombre>
+            <imagen_actor>../IMG/actors/LeonardoDicaprio.png</imagen_actor>
+        </actor>
+        <actor id="A13">
+            <nombre>Mark Ruffalo</nombre>
+            <imagen_actor>../IMG/actors/MarkRuffalo.png</imagen_actor>
+        </actor>
+        <actor id="A14">
+            <nombre>Carey Mulligan</nombre>
+            <imagen_actor>../IMG/actors/CareyMulligan.png</imagen_actor>
+        </actor>
+        <actor id="A15">
+            <nombre>Mone Kamishiraishi</nombre>
+            <imagen_actor>../IMG/actors/MoneKamishiraishi.png</imagen_actor>
+        </actor>
+        <actor id="A16">
+            <nombre>Ryunosuke Kamiki</nombre>
+            <imagen_actor>../IMG/actors/RyunosukeKamiki.png</imagen_actor>
+        </actor>
+        <actor id="A17">
+            <nombre>Ana de Armas</nombre>
+            <imagen_actor>../IMG/actors/AnaDeArmas.png</imagen_actor>
+        </actor>
+        <actor id="A18">
+            <nombre>James Garner</nombre>
+            <imagen_actor>../IMG/actors/JamesGarner.png</imagen_actor>
+        </actor>
+        <actor id="A19">
+            <nombre>Ryunosuke Kamiki</nombre>
+            <imagen_actor>../IMG/actors/RyunosukeKamiki.png</imagen_actor>
+        </actor>
+        <actor id="A20">
+            <nombre>Sylvia Hoeks</nombre>
+            <imagen_actor>../IMG/actors/SylviaHoeks.png</imagen_actor>
+        </actor>
+        <actor id="A21">
+            <nombre>Robin Wright</nombre>
+            <imagen_actor>../IMG/actors/RobinWright.png</imagen_actor>
+        </actor>
+        <actor id="A22">
+            <nombre>Dave Bautista</nombre>
+            <imagen_actor>../IMG/actors/DaveBautista.png</imagen_actor>
+        </actor>
+        <actor id="A23">
+            <nombre>David Dastmalchian</nombre>
+            <imagen_actor>../IMG/actors/DavidDastmalchian.png</imagen_actor>
+        </actor>
+        <actor id="A24">
+            <nombre>Gena Rowlands</nombre>
+            <imagen_actor>../IMG/actors/GenaRowlands.png</imagen_actor>
+        </actor>
+        <actor id="A25">
+            <nombre>Jared Leto</nombre>
+            <imagen_actor>../IMG/actors/JaredLeto.png</imagen_actor>
+        </actor>
+        <actor id="A26">
+            <nombre>Mackenzie Davis</nombre>
+            <imagen_actor>../IMG/actors/MackenzieDavis.png</imagen_actor>
+        </actor>
+    </actores>
+
+    <!-- Película 1: La La Land -->
+    <pelicula id="P001" clasificacion="PG-13" pais_origen="EE.UU.">
+        <titulo>La La Land</titulo>
+        <generos>
+            <genero>Drama</genero>
+            <genero>Musical</genero>
+            <genero>Romance</genero>
+        </generos>
+        <director>Damien Chazelle</director>
+        <duracion>2h 8m</duracion>
+        <fecha_estreno>9 de diciembre de 2016</fecha_estreno>
+        <idiomas>
+            <idioma>Inglés</idioma>
+            <idioma>Francés</idioma>
+        </idiomas>
+        <sinopsis>Un músico y una aspirante a actriz se enamoran en Los Ángeles mientras luchan por alcanzar sus sueños.</sinopsis>
+        <valoraciones>
+            <pepinometro>91</pepinometro>
+            <publico>88</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A1" rol="protagonista">
+                <personaje>Sebastian Wilder</personaje>
+            </actuador>
+            <actuador ref="A2" rol="protagonista">
+                <personaje>Mia Dolan</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C1">
+                <usuario>Cinephile123</usuario>
+                <valoracion>9.8/10</valoracion>
+                <contenido>Una historia de amor conmovedora con una increíble banda sonora. ¡Un clásico moderno!</contenido>
+                <fecha>2016-12-10</fecha>
+            </comentario>
+            <comentario id_comentario="C2">
+                <usuario>FilmFanatic</usuario>
+                <valoracion>9.5/10</valoracion>
+                <contenido>La dirección de Chazelle es magistral y la química entre Gosling y Stone es perfecta.</contenido>
+                <fecha>2016-12-11</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/LaLaLand.png</imagen>
+        <cartel>../IMG/films/LaLaLandCartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="Netflix" icon="../IMG/platforms/Netflix.png" url="https://www.netflix.com/watch/123456"/>
+            <plataforma nombre="Amazon Prime Video" icon="../IMG/platforms/PrimeVideo.png" url="https://www.amazon.com/dp/B07K9BLTHS"/>
+        </plataformas>
+    </pelicula>
+
+    <!-- Película 2: El Diario de Noa -->
+    <pelicula id="P002" clasificacion="PG-13" pais_origen="EE.UU.">
+        <titulo>El diario de Noa</titulo>
+        <generos>
+            <genero>Drama</genero>
+            <genero>Romance</genero>
+        </generos>
+        <director>Nick Cassavetes</director>
+        <duracion>2h 3m</duracion>
+        <fecha_estreno>25 de junio de 2004</fecha_estreno>
+        <idiomas>
+            <idioma>Inglés</idioma>
+        </idiomas>
+        <sinopsis>La historia de un amor imposible, pero eterno, entre Noah y Allie a lo largo de los años.</sinopsis>
+        <valoraciones>
+            <pepinometro>85</pepinometro>
+            <publico>87</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A1" rol="protagonista">
+                <personaje>Noah Calhoun</personaje>
+            </actuador>
+            <actuador ref="A3" rol="protagonista">
+                <personaje>Allie Hamilton</personaje>
+            </actuador>
+            <actuador ref="A18" rol="protagonista">
+                <personaje>Noah Calhoun (Mayor)</personaje>
+            </actuador>
+            <actuador ref="A24" rol="protagonista">
+                <personaje>Allie Hamilton (Mayor)</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C3">
+                <usuario>RomanticDreamer</usuario>
+                <valoracion>9/10</valoracion>
+                <contenido>Una historia de amor profunda que toca el corazón.</contenido>
+                <fecha>2004-07-02</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/TheNotebook.png</imagen>
+        <cartel>../IMG/films/TheNotebookCartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="Netflix" icon="../IMG/platforms/Netflix.png" url="https://www.netflix.com/watch/789456"/>
+        </plataformas>
+    </pelicula>
+
+    <!-- Película 3: Blade Runner 2049 -->
+    <pelicula id="P003" clasificacion="R" pais_origen="EE.UU.">
+        <titulo>Blade Runner 2049</titulo>
+        <generos>
+            <genero>Ciencia Ficción</genero>
+            <genero>Thriller</genero>
+            <genero>Misterio</genero>
+        </generos>
+        <director>Denis Villeneuve</director>
+        <duracion>2h 44m</duracion>
+        <fecha_estreno>6 de octubre de 2017</fecha_estreno>
+        <idiomas>
+            <idioma>Inglés</idioma>
+            <idioma>Español</idioma>
+        </idiomas>
+        <sinopsis>Un nuevo Blade Runner, K, descubre un secreto que podría destruir la sociedad, y que lo lleva a buscar a Rick Deckard, un antiguo Blade Runner perdido.</sinopsis>
+        <valoraciones>
+            <pepinometro>88</pepinometro>
+            <publico>84</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A1" rol="protagonista">
+                <personaje>Agente K</personaje>
+            </actuador>
+            <actuador ref="A17" rol="protagonista">
+                <personaje>Joi</personaje>
+            </actuador>
+            <actuador ref="A4" rol="secundario">
+                <personaje>Rick Deckard</personaje>
+            </actuador>
+            <actuador ref="A20" rol="secundario">
+                <personaje>Luv</personaje>
+            </actuador>
+            <actuador ref="A21" rol="secundario">
+                <personaje>Lieutenant Joshi</personaje>
+            </actuador>
+            <actuador ref="A22" rol="secundario">
+                <personaje>Sapper Morton</personaje>
+            </actuador>
+            <actuador ref="A25" rol="secundario">
+                <personaje>Niander Wallace</personaje>
+            </actuador>
+            <actuador ref="A26" rol="secundario">
+                <personaje>Mariette</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C4">
+                <usuario>SciFiFan</usuario>
+                <valoracion>9/10</valoracion>
+                <contenido>Visualmente impresionante, aunque su ritmo es un poco lento. Excelente secuela.</contenido>
+                <fecha>2017-10-07</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/BladeRunner2049.png</imagen>
+        <cartel>../IMG/films/BladeRunner2049Cartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="HBO Max" icon="../IMG/platforms/HBO.png" url="https://www.hbo.com/bladerunner2049"/>
+        </plataformas>
+    </pelicula>
+
+    <!-- Película 4: A Silent Voice -->
+    <pelicula id="P004" clasificacion="PG-13" pais_origen="Japón">
+        <titulo>A Silent Voice</titulo>
+        <generos>
+            <genero>Animación</genero>
+            <genero>Drama</genero>
+            <genero>Romance</genero>
+        </generos>
+        <director>Naoko Yamada</director>
+        <duracion>2h 9m</duracion>
+        <fecha_estreno>17 de septiembre de 2016</fecha_estreno>
+        <idiomas>
+            <idioma>Japonés</idioma>
+            <idioma>Inglés</idioma>
+        </idiomas>
+        <sinopsis>Un joven que acosa a una niña sordomuda en la primaria trata de redimir sus actos años después.</sinopsis>
+        <valoraciones>
+            <pepinometro>92</pepinometro>
+            <publico>94</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A6" rol="protagonista">
+                <personaje>Shoya Ishida</personaje>
+            </actuador>
+            <actuador ref="A5" rol="protagonista">
+                <personaje>Shoko Nishimiya</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C5">
+                <usuario>AnimeLover</usuario>
+                <valoracion>9.5/10</valoracion>
+                <contenido>Una película emocionalmente profunda y visualmente impresionante.</contenido>
+                <fecha>2016-09-18</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/ASilentVoice.png</imagen>
+        <cartel>../IMG/films/ASilentVoiceCartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="Netflix" icon="../IMG/platforms/Netflix.png" url="https://www.netflix.com/watch/123789"/>
+        </plataformas>
+    </pelicula>
+
+    <!-- Película 5: Fight Club -->
+    <pelicula id="P005" clasificacion="R" pais_origen="EE.UU.">
+        <titulo>Fight Club</titulo>
+        <generos>
+            <genero>Drama</genero>
+            <genero>Thriller</genero>
+        </generos>
+        <director>David Fincher</director>
+        <duracion>2h 19m</duracion>
+        <fecha_estreno>15 de octubre de 1999</fecha_estreno>
+        <idiomas>
+            <idioma>Inglés</idioma>
+        </idiomas>
+        <sinopsis>Un hombre insomne forma un club secreto de lucha con un carismático vendedor de jabón, lo que desencadenará una serie de eventos inesperados.</sinopsis>
+        <valoraciones>
+            <pepinometro>79</pepinometro>
+            <publico>90</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A9" rol="protagonista">
+                <personaje>Jack</personaje>
+            </actuador>
+            <actuador ref="A8" rol="protagonista">
+                <personaje>Tyler Durden</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C6">
+                <usuario>GrittyMovieBuff</usuario>
+                <valoracion>9/10</valoracion>
+                <contenido>Una película profunda con una narrativa impredecible. ¡Un clásico!</contenido>
+                <fecha>1999-10-20</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/FightClub.png</imagen>
+        <cartel>../IMG/films/FightClubCartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="HBO Max" icon="../IMG/platforms/HBO.png" url="https://www.hbo.com/fightclub"/>
+        </plataformas>
+    </pelicula>
+    
+    <!-- Película 6: (500) Days of Summer -->
+    <pelicula id="P006" clasificacion="PG-13" pais_origen="EE.UU.">
+        <titulo>(500) Days of Summer</titulo>
+        <generos>
+            <genero>Comedia</genero>
+            <genero>Drama</genero>
+            <genero>Romance</genero>
+        </generos>
+        <director>Marc Webb</director>
+        <duracion>1h 35m</duracion>
+        <fecha_estreno>17 de julio de 2009</fecha_estreno>
+        <idiomas>
+            <idioma>Inglés</idioma>
+        </idiomas>
+        <sinopsis>Una historia sobre el amor y las relaciones a través de los recuerdos de un hombre que rememora su relación con una chica llamada Summer.</sinopsis>
+        <valoraciones>
+            <pepinometro>85</pepinometro>
+            <publico>82</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A10" rol="protagonista">
+                <personaje>Tom</personaje>
+            </actuador>
+            <actuador ref="A11" rol="protagonista">
+                <personaje>Summer</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C7">
+                <usuario>RomanticSoul</usuario>
+                <valoracion>8.7/10</valoracion>
+                <contenido>Una historia única sobre el amor que es fresca, divertida y a la vez conmovedora.</contenido>
+                <fecha>2009-07-19</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/500DaysOfSummer.png</imagen>
+        <cartel>../IMG/films/500DaysOfSummerCartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="Netflix" icon="../IMG/platforms/Netflix.png" url="https://www.netflix.com/watch/987654"/>
+        </plataformas>
+    </pelicula>
+
+    <!-- Película 7: Shutter Island -->
+    <pelicula id="P007" clasificacion="R" pais_origen="EE.UU.">
+        <titulo>Shutter Island</titulo>
+        <generos>
+            <genero>Misterio</genero>
+            <genero>Thriller</genero>
+            <genero>Suspenso</genero>
+        </generos>
+        <director>Martin Scorsese</director>
+        <duracion>2h 18m</duracion>
+        <fecha_estreno>19 de febrero de 2010</fecha_estreno>
+        <idiomas>
+            <idioma>Inglés</idioma>
+        </idiomas>
+        <sinopsis>Un marshal de los EE.UU. investiga la desaparición de una prisionera de un hospital psiquiátrico en una isla remota, pero pronto comienza a dudar de su propia cordura.</sinopsis>
+        <valoraciones>
+            <pepinometro>82</pepinometro>
+            <publico>88</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A12" rol="protagonista">
+                <personaje>Teddy Daniels</personaje>
+            </actuador>
+            <actuador ref="A13" rol="secundario">
+                <personaje>Chuck Aule</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C8">
+                <usuario>ThrillerFan</usuario>
+                <valoracion>9.2/10</valoracion>
+                <contenido>Una trama intrigante y un giro final sorprendente. ¡Un thriller psicológico impresionante!</contenido>
+                <fecha>2010-02-22</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/ShutterIsland.png</imagen>
+        <cartel>../IMG/films/ShutterIslandCartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="Amazon Prime Video" icon="../IMG/platforms/PrimeVideo.png" url="https://www.amazon.com/dp/B003JZ12ZA"/>
+        </plataformas>
+    </pelicula>
+
+    <!-- Película 8: Drive -->
+    <pelicula id="P008" clasificacion="R" pais_origen="EE.UU.">
+        <titulo>Drive</titulo>
+        <generos>
+            <genero>Acción</genero>
+            <genero>Drama</genero>
+            <genero>Crimen</genero>
+        </generos>
+        <director>Nicolas Winding Refn</director>
+        <duracion>1h 40m</duracion>
+        <fecha_estreno>16 de septiembre de 2011</fecha_estreno>
+        <idiomas>
+            <idioma>Inglés</idioma>
+        </idiomas>
+        <sinopsis>Un conductor de stunt y mecánico se ve envuelto en un peligroso robo cuando decide ayudar a su vecina, pero se enfrenta a un mundo de crimen y violencia.</sinopsis>
+        <valoraciones>
+            <pepinometro>79</pepinometro>
+            <publico>86</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A1" rol="protagonista">
+                <personaje>Driver</personaje>
+            </actuador>
+            <actuador ref="A14" rol="secundario">
+                <personaje>Irene</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C9">
+                <usuario>ActionFan</usuario>
+                <valoracion>8.5/10</valoracion>
+                <contenido>Una película visualmente cautivadora, con una gran actuación de Gosling. Suspenso en cada escena.</contenido>
+                <fecha>2011-09-18</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/Drive.png</imagen>
+        <cartel>../IMG/films/DriveCartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="Netflix" icon="../IMG/platforms/Netflix.png" url="https://www.netflix.com/watch/654321"/>
+        </plataformas>
+    </pelicula>
+
+    <!-- Película 9: Your Name -->
+    <pelicula id="P009" clasificacion="PG" pais_origen="Japón">
+        <titulo>Your Name</titulo>
+        <generos>
+            <genero>Animación</genero>
+            <genero>Romance</genero>
+            <genero>Fantástico</genero>
+        </generos>
+        <director>Makoto Shinkai</director>
+        <duracion>1h 46m</duracion>
+        <fecha_estreno>3 de agosto de 2016</fecha_estreno>
+        <idiomas>
+            <idioma>Japonés</idioma>
+            <idioma>Inglés</idioma>
+        </idiomas>
+        <sinopsis>Dos adolescentes de diferentes ciudades comienzan a intercambiar cuerpos inexplicablemente y desarrollan un vínculo a través de sus experiencias compartidas.</sinopsis>
+        <valoraciones>
+            <pepinometro>94</pepinometro>
+            <publico>90</publico>
+        </valoraciones>
+        <reparto>
+            <actuador ref="A15" rol="protagonista">
+                <personaje>Mitshua</personaje>
+            </actuador>
+            <actuador ref="A16" rol="protagonista">
+                <personaje>Taki</personaje>
+            </actuador>
+        </reparto>
+        <comentarios>
+            <comentario id_comentario="C10">
+                <usuario>AnimeLover</usuario>
+                <valoracion>9.6/10</valoracion>
+                <contenido>Una obra maestra de la animación japonesa, una historia de amor hermosa y conmovedora.</contenido>
+                <fecha>2016-08-05</fecha>
+            </comentario>
+        </comentarios>
+        <imagen>../IMG/films/YourName.png</imagen>
+        <cartel>../IMG/films/YourNameCartel.png</cartel>
+        <plataformas>
+            <plataforma nombre="Netflix" icon="../IMG/platforms/Netflix.png" url="https://www.netflix.com/watch/987654321"/>
+        </plataformas>
+    </pelicula>
+
+    <!-- Las otras películas siguen el mismo formato -->
+</peliculas>

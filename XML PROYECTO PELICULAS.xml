@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--XML Y DTD EDRIAN PROYECTO-->
+<!--DTD-->
+<!DOCTYPE biblioteca[
+<!ELEMENT biblioteca (pelicula+, actores)>
+<!ELEMENT pelicula (titulo, anioSalida, director*, sinopsis, cast, generos, idiomaOriginal, paisOriginal, duracion, dondeVer, puntuacionPublico, puntuacionCritica, imagen, estudio)>
+<!ELEMENT cast (actorCast+)>
+<!ELEMENT generos (genero+)>
+<!ELEMENT dondeVer (link+)>
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT anioSalida EMPTY>
+<!ELEMENT director (#PCDATA)>
+<!ELEMENT sinopsis (#PCDATA)>
+<!ELEMENT actorCast EMPTY>
+<!ELEMENT genero (#PCDATA)>
+<!ELEMENT idiomaOriginal (#PCDATA)>
+<!ELEMENT paisOriginal (#PCDATA)>
+<!ELEMENT duracion (#PCDATA)>
+<!ELEMENT link (#PCDATA)>
+<!ELEMENT puntuacionPublico (#PCDATA)>
+<!ELEMENT puntuacionCritica (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>
+<!ELEMENT estudio (#PCDATA)>
+
+<!ELEMENT actores (actor)+>
+<!ELEMENT actor (#PCDATA)>
+
+<!-- ATRIBUTOS -->
+<!ATTLIST pelicula identificacion ID #REQUIRED>
+<!ATTLIST anioSalida anio CDATA #REQUIRED> 
+<!ATTLIST actor actorID ID #REQUIRED>
+<!ATTLIST actor peliculaID IDREFS #REQUIRED> 
+<!ATTLIST actorCast actorID IDREF #REQUIRED>
+]>
+<!--XML-->
+<biblioteca>
+  <pelicula identificacion="p1">
+    <titulo>El padrino</titulo>
+    <anioSalida anio="1972"/>
+    <director>Francis Ford Coppola</director>
+    <sinopsis>La historia de la familia Corleone, una poderosa familia mafiosa en Nueva York, y la transformación de Michael Corleone de un forastero reacio a un despiadado jefe de la mafia.</sinopsis>
+    <cast>
+      <actorCast actorID="a1"/>
+      <actorCast actorID="a2"/>
+      <actorCast actorID="a3"/>
+      <actorCast actorID="a4"/>
+      <actorCast actorID="a5"/>
+      <actorCast actorID="a6"/>
+      <actorCast actorID="a7"/>
+      <actorCast actorID="a8"/>
+      <actorCast actorID="a9"/>
+      <actorCast actorID="a10"/>
+      <actorCast actorID="a11"/>
+      <actorCast actorID="a12"/>
+    </cast>
+    <generos>
+      <genero>Crimen</genero>
+      <genero>Drama</genero>
+    </generos>
+    <idiomaOriginal>Inglés</idiomaOriginal>
+    <paisOriginal>Estados Unidos</paisOriginal>
+    <duracion>175 minutos</duracion>
+    <dondeVer>
+      <link>https://www.paramountplus.com/movies/the-godfather/</link>
+      <link>https://www.netflix.com/title/60011152</link>
+      <link>https://www.amazon.com/The-Godfather-Marlon-Brando/dp/B001G8O7UQ</link>
+    </dondeVer>
+    <puntuacionPublico>9.2</puntuacionPublico>
+    <puntuacionCritica>100</puntuacionCritica>
+    <imagen>https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg</imagen>
+    <estudio>Paramount Pictures</estudio>
+  </pelicula>
+
+  <pelicula identificacion="p2">
+    <titulo>El caballero de la noche</titulo>
+    <anioSalida anio="2008"/>
+    <director>Christopher Nolan</director>
+    <sinopsis>Batman se enfrenta a su mayor enemigo, el Joker, un criminal caótico que busca sumir a Gotham en la anarquía, poniendo a prueba los límites del héroe y su moral.</sinopsis>
+    <cast>
+      <actorCast actorID="a13"/>
+      <actorCast actorID="a14"/>
+      <actorCast actorID="a15"/>
+      <actorCast actorID="a16"/>
+      <actorCast actorID="a17"/>
+      <actorCast actorID="a18"/>
+      <actorCast actorID="a19"/>
+      <actorCast actorID="a20"/>
+    </cast>
+    <generos>
+      <genero>Acción</genero>
+      <genero>Crimen</genero>
+      <genero>Drama</genero>
+    </generos>
+    <idiomaOriginal>Inglés</idiomaOriginal>
+    <paisOriginal>Estados Unidos</paisOriginal>
+    <duracion>152 minutos</duracion>
+    <dondeVer>
+      <link>https://www.hbomax.com/mx/es/movies/the-dark-knight</link>
+      <link>https://www.amazon.com/El-caballero-de-la-noche-DVD/dp/B002Q4U5R4</link>
+      <link>https://www.netflix.com/title/70131314</link>
+    </dondeVer>
+    <puntuacionPublico>9.0</puntuacionPublico>
+    <puntuacionCritica>94</puntuacionCritica>
+    <imagen>https://upload.wikimedia.org/wikipedia/en/8/8a/Dark_Knight.jpg</imagen>
+    <estudio>Warner Bros. Pictures</estudio>
+  </pelicula>
+  
+  <pelicula identificacion="p3">
+    <titulo>Pulp Fiction</titulo>
+    <anioSalida anio="1994"/>
+    <director>Quentin Tarantino</director>
+    <sinopsis>La historia entrelazada de varios criminales de Los Ángeles, incluyendo asesinos a sueldo, un boxeador y un gánster con su esposa, con una narrativa no lineal y diálogos memorables.</sinopsis>
+    <cast>
+      <actorCast actorID="a21"/>
+      <actorCast actorID="a22"/>
+      <actorCast actorID="a23"/>
+      <actorCast actorID="a24"/>
+      <actorCast actorID="a25"/>
+      <actorCast actorID="a26"/>
+    </cast>
+    <generos>
+      <genero>Crimen</genero>
+      <genero>Drama</genero>
+    </generos>
+    <idiomaOriginal>Inglés</idiomaOriginal>
+    <paisOriginal>Estados Unidos</paisOriginal>
+    <duracion>154 minutos</duracion>
+    <dondeVer>
+      <link>https://www.netflix.com/title/880640</link>
+      <link>https://www.amazon.com/Pulp-Fiction-John-Travolta/dp/B00BQED7IE</link>
+      <link>https://www.hbomax.com/mx/es/movies/pulp-fiction</link>
+    </dondeVer>
+    <puntuacionPublico>8.9</puntuacionPublico>
+    <puntuacionCritica>94</puntuacionCritica>
+    <imagen>https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg</imagen>
+    <estudio>Miramax Films</estudio>
+  </pelicula>
+
+  <pelicula identificacion="p4">
+    <titulo>The Lord of the Rings: The Fellowship of the Ring</titulo>
+    <anioSalida anio="2001"/>
+    <director>Peter Jackson</director>
+    <sinopsis>Un hobbit llamado Frodo emprende un peligroso viaje para destruir un anillo mágico y evitar que caiga en manos del Señor Oscuro Sauron, acompañado por una comunidad de valientes aliados.</sinopsis>
+    <cast>
+      <actorCast actorID="a27"/>
+      <actorCast actorID="a28"/>
+      <actorCast actorID="a29"/>
+      <actorCast actorID="a30"/>
+      <actorCast actorID="a31"/>
+      <actorCast actorID="a32"/>
+    </cast>
+    <generos>
+      <genero>Fantasía</genero>
+      <genero>Aventura</genero>
+    </generos>
+    <idiomaOriginal>Inglés</idiomaOriginal>
+    <paisOriginal>Estados Unidos</paisOriginal>
+    <duracion>178 minutos</duracion>
+    <dondeVer>
+      <link>https://www.amazon.com/dp/B0094GSRYW</link>
+      <link>https://www.hbomax.com/mx/es/movies/the-lord-of-the-rings-the-fellowship-of-the-ring</link>
+      <link>https://www.netflix.com/title/120405</link>
+    </dondeVer>
+    <puntuacionPublico>8.8</puntuacionPublico>
+    <puntuacionCritica>91</puntuacionCritica>
+    <imagen>https://upload.wikimedia.org/wikipedia/en/8/87/Ringstrilogyposter.jpg</imagen>
+    <estudio>New Line Cinema</estudio>
+  </pelicula>
+  
+  <pelicula identificacion="p5">
+    <titulo>Inception</titulo>
+    <anioSalida anio="2010"/>
+    <director>Christopher Nolan</director>
+    <sinopsis>Dom Cobb es un ladrón que posee la habilidad de entrar en los sueños de las personas y robar sus secretos del subconsciente. Se le ofrece una oportunidad para borrar su pasado si puede implantar una idea en la mente de alguien en lugar de robarla.</sinopsis>
+    <cast>
+      <actorCast actorID="a33"/>
+      <actorCast actorID="a34"/>
+      <actorCast actorID="a35"/>
+      <actorCast actorID="a36"/>
+      <actorCast actorID="a37"/>
+      <actorCast actorID="a38"/>
+    </cast>
+    <generos>
+      <genero>Ciencia Ficción</genero>
+      <genero>Thriller</genero>
+    </generos>
+    <idiomaOriginal>Inglés</idiomaOriginal>
+    <paisOriginal>Estados Unidos</paisOriginal>
+    <duracion>148 minutos</duracion>
+    <dondeVer>
+      <link>https://www.netflix.com/title/70131314</link>
+      <link>https://www.amazon.com/dp/B0047WJ11C</link>
+      <link>https://www.hbo.com/movies/inception</link>
+    </dondeVer>
+    <puntuacionPublico>8.8</puntuacionPublico>
+    <puntuacionCritica>87</puntuacionCritica>
+    <imagen>https://upload.wikimedia.org/wikipedia/en/7/7f/Inception_ver3.jpg</imagen>
+    <estudio>Warner Bros.</estudio>
+  </pelicula>
+
+  <actores>
+    <actor actorID="a1" peliculaID="p1">Marlon Brando</actor>
+    <actor actorID="a2" peliculaID="p1">Al Pacino</actor>
+    <actor actorID="a3" peliculaID="p1">James Caan</actor>
+    <actor actorID="a4" peliculaID="p1">Diane Keaton</actor>
+    <actor actorID="a5" peliculaID="p1">Richard S. Castellano</actor>
+    <actor actorID="a6" peliculaID="p1">Sterling Hayden</actor>
+    <actor actorID="a7" peliculaID="p1">John Marley</actor>
+    <actor actorID="a8" peliculaID="p1">Rudy Bond</actor>
+    <actor actorID="a9" peliculaID="p1">Al Lettieri</actor>
+    <actor actorID="a10" peliculaID="p1">Simonetta Stefanelli</actor>
+    <actor actorID="a11" peliculaID="p1">Morgana King</actor>
+    <actor actorID="a12" peliculaID="p1">Sterling Hayden</actor>
+    
+    <actor actorID="a13" peliculaID="p2">Christian Bale</actor>
+    <actor actorID="a14" peliculaID="p2">Heath Ledger</actor>
+    <actor actorID="a15" peliculaID="p2">Gary Oldman</actor>
+    <actor actorID="a16" peliculaID="p2">Aaron Eckhart</actor>
+    <actor actorID="a17" peliculaID="p2">Maggie Gyllenhaal</actor>
+    <actor actorID="a18" peliculaID="p2">Michael Caine</actor>
+    <actor actorID="a19" peliculaID="p2">Morgan Freeman</actor>
+    <actor actorID="a20" peliculaID="p2">Cillian Murphy</actor>
+
+    <actor actorID="a21" peliculaID="p3">John Travolta</actor>
+    <actor actorID="a22" peliculaID="p3">Samuel L. Jackson</actor>
+    <actor actorID="a23" peliculaID="p3">Uma Thurman</actor>
+    <actor actorID="a24" peliculaID="p3">Bruce Willis</actor>
+    <actor actorID="a25" peliculaID="p3">Ving Rhames</actor>
+    <actor actorID="a26" peliculaID="p3">Harvey Keitel</actor>
+
+    <actor actorID="a27" peliculaID="p4">Elijah Wood</actor>
+    <actor actorID="a28" peliculaID="p4">Ian McKellen</actor>
+    <actor actorID="a29" peliculaID="p4">Viggo Mortensen</actor>
+    <actor actorID="a30" peliculaID="p4">Sean Astin</actor>
+    <actor actorID="a31" peliculaID="p4">Orlando Bloom</actor>
+    <actor actorID="a32" peliculaID="p4">Cate Blanchett</actor>
+  
+    <actor actorID="a33" peliculaID="p5">Leonardo DiCaprio</actor>
+    <actor actorID="a34" peliculaID="p5">Joseph Gordon-Levitt</actor>
+    <actor actorID="a35" peliculaID="p5">Elliot Page</actor>
+    <actor actorID="a36" peliculaID="p5">Tom Hardy</actor>
+    <actor actorID="a37" peliculaID="p5">Ken Watanabe</actor>
+    <actor actorID="a38" peliculaID="p5">Marion Cotillard</actor>
+  </actores>
+</biblioteca>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LowElo</title>
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Aquí se puede linkar la hoja de estilos propia -->
+    <link rel="stylesheet" href="Estilos/css3.css">
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+        crossorigin="anonymous"></script>
+
+    <header data-bs-theme="dark" class="header">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary navegador">
+            <div class="container-fluid">
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <nav class="navbar">
+                        <div class="container">
+                            <a class="navbar-brand" href="#">
+                                <img src="img/UmiLogoW.png" width="40" height="40">
+                            </a>
+                        </div>
+                    </nav>
+                    <form class="d-flex container-xl ps-0" role="search">
+                        <input class="form-control me-2 container-fluid" type="search"
+                            placeholder="¿Me estas buscando a mi?" aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit">Buscar</button>
+                    </form>
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 pe-5 p-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Películas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Listas</a>
+                        </li>
+                        <li class="nav-item">
+                            <button type="button" class="btn btn-danger sizebtn text-center">Pro+</button>
+                        </li>
+                        <li class="nav-item ps-2 pe-5">
+                            <div class="dropdown btn-group">
+                                <button class="btn btn-success btn-log" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                    <span class="log-text">Reseña</span>
+                                </button>
+                                <button class="btn btn-success btn-log-dropdown dropdown-toggle" type="button"
+                                    id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="dropdown-arrow"></span>
+                                </button>
+                                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton" data-bs-theme="dark">
+                                    <li><a class="dropdown-item" href="#">Crear una nueva lista...</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <img src="https://walter-r2.trakt.tv/images/movies/000/856/080/fanarts/full/00e8c46fa5.jpg" alt="Cartel de Anora" class="banner">
+    </div>
+
+    <div class="container content">
+        <div class="row">
+            <div class="col-md-4">
+                <img src="https://walter-r2.trakt.tv/images/movies/000/856/080/posters/thumb/6c9c616b9e.jpg.webp" alt="Cartel de Anora" class="img-fluid sticky-poster poster">
+            </div>
+            <div class="col-md-8">
+                <h1>Anora (2024)</h1>
+                <p><strong>Géneros:</strong> Comedia, Drama, Romance</p>
+                <p><strong>Director:</strong> Sean Baker</p>
+                <p><strong>Duración:</strong> 2h 19m</p>
+                <p><strong>Idioma:</strong> Armenio, Inglés, Ruso</p>
+                <p><strong>Sinopsis:</strong> Una joven trabajadora sexual de Brooklyn tiene su oportunidad de una historia de Cenicienta cuando conoce y se casa impulsivamente con el hijo de un oligarca...</p>
+            </div>
+        </div>
+    </div>
+    <div class="container pt-5 mt-4 text-center">
+        <h2>Reparto principal</h2>
+        <div class="row">
+            <!-- Tarjeta de actor -->
+            <div id="miCarrusel" class="mi-carrusel">
+                <div class="mi-carrusel-inner">
+                    <div class="mi-carrusel-item activo">
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/000/658/296/headshots/thumb/3f314fdbc3.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/000/658/296/headshots/thumb/3f314fdbc3.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/000/658/296/headshots/thumb/3f314fdbc3.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/000/658/296/headshots/thumb/3f314fdbc3.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="mi-carrusel-item">
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/002/233/014/headshots/thumb/0293d0dcab.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/002/233/014/headshots/thumb/0293d0dcab.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/002/233/014/headshots/thumb/0293d0dcab.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/002/233/014/headshots/thumb/0293d0dcab.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="mi-carrusel-item">
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/000/465/411/headshots/thumb/272ce0694e.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/000/465/411/headshots/thumb/272ce0694e.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/000/465/411/headshots/thumb/272ce0694e.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-4 p-3">
+                            <div class="card">
+                                <img src="https://walter-r2.trakt.tv/images/people/000/465/411/headshots/thumb/272ce0694e.jpg.webp" class="card-img-top" alt="Nombre del Actor">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nombre del Actor</h5>
+                                    <p class="card-text">Personaje interpretado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        
+                <button class="mi-carrusel-control" onclick="moverCarrusel(-1)">Anterior</button>
+                <button class="mi-carrusel-control" onclick="moverCarrusel(1)">Siguiente</button>
+            </div>
+        
+        </div>
+    </div>
+    
+    <div class="container mt-4 mb-4">
+        <h2>Reseñas</h2>
+        <div class="list-group">
+            <!-- Comentario -->
+            <div class="list-group-item">
+                <div class="d-flex pfp p-1">
+                    <img src="https://s1.zerochan.net/Lulu.%28League.of.Legends%29.600.3357404.jpg" width="30" height="30">
+                    <h5 class="mb-1 ps-2">Usuario 1</h5>
+                </div>
+                <div class="estrellasCustom">
+                    <h2>★</h2>
+                    <h2>★</h2>
+                    <h2>★</h2>
+                    <h2>★</h2>
+                    <h2>☆</h2>
+                  </div>
+                <p class="mb-1">Comentario del usuario...</p>
+                <small>Fecha del comentario</small>
+            </div>
+            <!-- Repite los comentarios según sea necesario -->
+        </div>
+    </div> 
+
+    <!-- Footer -->
+    <footer class="text-center py-4 bg-dark text-white">
+        <p>&copy; 2024 Pelis. Todos los derechos reservados.</p>
+    </footer>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" data-bs-theme="dark">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5 text-white" id="exampleModalLabel">Añade una reseña a tus películas...</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3">
+                    <input class="form-control" id="exampleFormControlInput1" placeholder="Busca una película...">
+                </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-success">Hacer reseña</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <script>
+        let indice = 0;
+        const items = document.querySelectorAll('.mi-carrusel-item');
+
+        function moverCarrusel(direccion) {
+            items[indice].classList.remove('activo');
+            indice = (indice + direccion + items.length) % items.length;
+            items[indice].classList.add('activo');
+        }
+    </script>
+</body>
+
+</html>

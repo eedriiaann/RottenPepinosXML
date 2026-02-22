@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dropdown Grid</title>
+  <style>
+    /* Estilo para el contenedor del grid */
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+      gap: 10px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    
+    /* Estilo para cada celda del grid */
+    .grid-item {
+      padding: 10px;
+      background-color: lightblue;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+
+    /* Estilo para los dropdown */
+    .dropdown {
+      width: 100%;
+      padding: 10px;
+      background-color: white;
+      border: 1px solid #ccc;
+      cursor: pointer;
+    }
+
+    /* Estilo para los elementos dentro del dropdown */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: white;
+      min-width: 100%;
+      border: 1px solid #ccc;
+      z-index: 1;
+    }
+
+    /* Estilo para mostrar los elementos del dropdown */
+    .dropdown.open .dropdown-content {
+      display: block;
+    }
+
+    .dropdown-content div {
+      padding: 10px;
+      cursor: pointer;
+    }
+
+    .dropdown-content div:hover {
+      background-color: lightgray;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grid-container">
+    <div class="grid-item">
+      <div class="dropdown">
+        Opción 1
+        <div class="dropdown-content">
+          <div>Opción 1A</div>
+          <div>Opción 1B</div>
+          <div>Opción 1C</div>
+          <div>Opción 1D</div>
+          <div>Opción 1E</div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-item">
+      <div class="dropdown">
+        Opción 2
+        <div class="dropdown-content">
+          <div>Opción 2A</div>
+          <div>Opción 2B</div>
+          <div>Opción 2C</div>
+          <div>Opción 2D</div>
+          <div>Opción 2E</div>
+        </div>
+      </div>
+    </div>
+    <div class="grid-item">
+      <div class="dropdown">
+        Opción 3
+        <div class="dropdown-content">
+          <div>Opción 3A</div>
+          <div>Opción 3B</div>
+          <div>Opción 3C</div>
+          <div>Opción 3D</div>
+          <div>Opción 3E</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Función para manejar la expansión del dropdown
+    document.querySelectorAll('.dropdown').forEach(function(dropdown) {
+      dropdown.addEventListener('click', function() {
+        this.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE peliculas [
+    <!ELEMENT peliculas (pelicula+)>
+    <!ELEMENT pelicula (titulo, generos, director, duracion, fecha_estreno, idiomas, sinopsis, valoraciones, reparto, comentarios)>
+    <!ELEMENT titulo (#PCDATA)>
+    
+    <!ELEMENT generos (genero+)>
+    <!ELEMENT genero (#PCDATA)>
+    
+    <!ELEMENT director (#PCDATA)>
+    <!ELEMENT duracion (#PCDATA)>
+    <!ELEMENT fecha_estreno (#PCDATA)>
+    
+    <!ELEMENT idiomas (idioma+)>
+    <!ELEMENT idioma (#PCDATA)>
+    
+    <!ELEMENT sinopsis (#PCDATA)>
+    
+    <!ELEMENT valoraciones (pepinometro, publico)>
+    <!ELEMENT pepinometro (#PCDATA)>
+    <!ELEMENT publico (#PCDATA)>
+    
+    <!ELEMENT reparto (actor+)>
+    <!ELEMENT actor (nombre, personaje)>
+    <!ELEMENT nombre (#PCDATA)>
+    <!ELEMENT personaje (#PCDATA)>
+    
+    <!ELEMENT comentarios (comentario*)>
+    <!ELEMENT comentario (usuario, valoracion, contenido, fecha)>
+    <!ELEMENT usuario (#PCDATA)>
+    <!ELEMENT valoracion (#PCDATA)>
+    <!ELEMENT contenido (#PCDATA)>
+    <!ELEMENT fecha (#PCDATA)>
+]>
+
+<peliculas>
+    <pelicula>
+        <titulo>Anora</titulo>
+        <generos>
+            <genero>Comedia</genero>
+            <genero>Drama</genero>
+            <genero>Romance</genero>
+        </generos>
+        <director>Sean Baker</director>
+        <duracion>2h 19m</duracion>
+        <fecha_estreno>31 de octubre de 2024</fecha_estreno>
+        <idiomas>
+            <idioma>Armenio</idioma>
+            <idioma>Inglés</idioma>
+            <idioma>Ruso</idioma>
+        </idiomas>
+        <sinopsis>Una joven trabajadora sexual de Brooklyn tiene su oportunidad de una historia de Cenicienta cuando conoce y se casa impulsivamente con el hijo de un oligarca...</sinopsis>
+        <valoraciones>
+            <pepinometro>90</pepinometro>
+            <publico>90</publico>
+        </valoraciones>
+        <reparto>
+            <actor>
+                <nombre>Nombre del Actor 1</nombre>
+                <personaje>Personaje interpretado 1</personaje>
+            </actor>
+            <actor>
+                <nombre>Nombre del Actor 2</nombre>
+                <personaje>Personaje interpretado 2</personaje>
+            </actor>
+        </reparto>
+        <comentarios>
+            <comentario>
+                <usuario>Usuario 1</usuario>
+                <valoracion>4.5</valoracion>
+                <contenido>Comentario del usuario...</contenido>
+                <fecha>Fecha del comentario</fecha>
+            </comentario>
+        </comentarios>
+    </pelicula>
+
+    <pelicula>
+        <titulo>Película 2</titulo>
+        <generos>
+            <genero>Acción</genero>
+            <genero>Aventura</genero>
+        </generos>
+        <director>Director 2</director>
+        <duracion>1h 50m</duracion>
+        <fecha_estreno>15 de marzo de 2025</fecha_estreno>
+        <idiomas>
+            <idioma>Español</idioma>
+            <idioma>Inglés</idioma>
+        </idiomas>
+        <sinopsis>Una historia épica de valentía y redención...</sinopsis>
+        <valoraciones>
+            <pepinometro>85</pepinometro>
+            <publico>88</publico>
+        </valoraciones>
+        <reparto>
+            <actor>
+                <nombre>Nombre del Actor 3</nombre>
+                <personaje>Personaje interpretado 3</personaje>
+            </actor>
+        </reparto>
+        <comentarios>
+        </comentarios>
+    </pelicula>
+</peliculas>

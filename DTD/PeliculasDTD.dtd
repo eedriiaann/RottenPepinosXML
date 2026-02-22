@@ -1,0 +1,58 @@
+<!ELEMENT peliculas (actores+, pelicula+)>
+<!ELEMENT pelicula (titulo, generos, director, duracion, fecha_estreno, idiomas, sinopsis, valoraciones, reparto, comentarios, imagen, cartel, plataformas)>
+<!ELEMENT actores (actor)+>
+<!ELEMENT actor (nombre, imagen_actor)>
+<!ELEMENT imagen_actor (#PCDATA)>
+<!ELEMENT nombre (#PCDATA)>
+
+<!ELEMENT titulo (#PCDATA)>
+
+<!ELEMENT generos (genero)+>
+<!ELEMENT genero (#PCDATA)>
+
+<!ELEMENT director (#PCDATA)>
+<!ELEMENT duracion (#PCDATA)>
+<!ELEMENT fecha_estreno (#PCDATA)>
+
+<!ELEMENT idiomas (idioma)+>
+<!ELEMENT idioma (#PCDATA)>
+
+<!ELEMENT sinopsis (#PCDATA)>
+
+<!ELEMENT valoraciones (pepinometro, publico)>
+<!ELEMENT pepinometro (#PCDATA)>
+<!ELEMENT publico (#PCDATA)>
+
+<!ELEMENT reparto (actuador)+>
+<!ELEMENT actuador (personaje)>
+
+<!ELEMENT personaje (#PCDATA)>
+
+<!ELEMENT comentarios (comentario)*>
+<!ELEMENT comentario (usuario, valoracion, contenido, fecha)>
+
+<!ELEMENT usuario (#PCDATA)>
+<!ELEMENT valoracion (#PCDATA)>
+<!ELEMENT contenido (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>
+
+<!ELEMENT imagen (#PCDATA)>
+<!ELEMENT cartel (#PCDATA)>
+
+<!ELEMENT plataformas (plataforma)+>
+<!ELEMENT plataforma (#PCDATA)>
+
+<!ATTLIST plataforma nombre CDATA #REQUIRED>
+<!ATTLIST plataforma url CDATA #REQUIRED>
+<!ATTLIST plataforma icon CDATA #REQUIRED>
+
+<!ATTLIST pelicula id ID #REQUIRED>
+<!ATTLIST pelicula clasificacion CDATA #REQUIRED>
+<!ATTLIST pelicula pais_origen CDATA #REQUIRED>
+
+<!ATTLIST actor id ID #REQUIRED>
+<!ATTLIST actuador ref IDREFS #IMPLIED>
+<!ATTLIST actuador rol (protagonista | secundario) #IMPLIED> 
+
+<!ATTLIST comentario id_comentario ID #REQUIRED>
+

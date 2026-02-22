@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  
+  <!-- Definición de tipos simples -->
+  <xs:simpleType name="valoracionType">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="100"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="fechaType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="\d{1,2} de \w+ de \d{4}"/>
+    </xs:restriction>
+  </xs:simpleType>
+  
+  <xs:simpleType name="fechaType2">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="\d{4}-\d{2}-\d{2}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="duracionType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="\d{1,2}h \d{1,2}m"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Definición de elementos complejos -->
+  <xs:complexType name="actorType">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="imagen_actor" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="comentarioType">
+    <xs:sequence>
+      <xs:element name="usuario" type="xs:string"/>
+      <xs:element name="valoracion" type="xs:string"/>
+      <xs:element name="contenido" type="xs:string"/>
+      <xs:element name="fecha" type="fechaType2"/>
+    </xs:sequence>
+    <xs:attribute name="id_comentario" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="actuadorType">
+    <xs:sequence>
+      <xs:element name="personaje" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="ref" type="xs:string" use="required"/>
+    <xs:attribute name="rol" type="xs:string" use="required"/>
+  </xs:complexType>
+
+<xs:complexType name="plataformaType">
+  <xs:attribute name="nombre" type="xs:string"/>
+  <xs:attribute name="icon" type="xs:string"/>
+  <xs:attribute name="url" type="xs:string"/>
+</xs:complexType>
+
+
+
+  <!-- Nuevo tipo para la secuencia de géneros -->
+  <xs:complexType name="generosType">
+    <xs:sequence>
+      <xs:element name="genero" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Nuevo tipo para la secuencia de idiomas -->
+  <xs:complexType name="idiomasType">
+    <xs:sequence>
+      <xs:element name="idioma" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Nuevo tipo para la secuencia de valoraciones -->
+  <xs:complexType name="valoracionesType">
+    <xs:sequence>
+      <xs:element name="pepinometro" type="valoracionType"/>
+      <xs:element name="publico" type="valoracionType"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Nuevo tipo para la secuencia de repartos -->
+  <xs:complexType name="repartoType">
+    <xs:sequence>
+      <xs:element name="actuador" type="actuadorType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Nuevo tipo para la secuencia de comentarios -->
+  <xs:complexType name="comentariosType">
+    <xs:sequence>
+      <xs:element name="comentario" type="comentarioType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Nuevo tipo para la secuencia de plataformas -->
+  <xs:complexType name="plataformasType">
+    <xs:sequence>
+      <xs:element name="plataforma" type="plataformaType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Tipo de película, ahora más limpio -->
+  <xs:complexType name="peliculaType">
+    <xs:sequence>
+      <xs:element name="titulo" type="xs:string"/>
+      <xs:element name="generos" type="generosType"/>
+      <xs:element name="director" type="xs:string"/>
+      <xs:element name="duracion" type="duracionType"/>
+      <xs:element name="fecha_estreno" type="fechaType"/>
+      <xs:element name="idiomas" type="idiomasType"/>
+      <xs:element name="sinopsis" type="xs:string"/>
+      <xs:element name="valoraciones" type="valoracionesType"/>
+      <xs:element name="reparto" type="repartoType"/>
+      <xs:element name="comentarios" type="comentariosType"/>
+      <xs:element name="imagen" type="xs:string"/>
+      <xs:element name="cartel" type="xs:string"/>
+      <xs:element name="plataformas" type="plataformasType"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+    <xs:attribute name="clasificacion" type="xs:string" use="required"/>
+    <xs:attribute name="pais_origen" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Tipo de actores -->
+  <xs:complexType name="actoresType">
+    <xs:sequence>
+      <xs:element name="actor" type="actorType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Tipo raíz -->
+  <xs:complexType name="peliculasType">
+    <xs:sequence>
+      <xs:element name="actores" type="actoresType"/>
+      <xs:element name="pelicula" type="peliculaType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Elemento raíz -->
+  <xs:element name="peliculas" type="peliculasType"/>
+  
+</xs:schema>
